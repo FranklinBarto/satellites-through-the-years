@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/satellites-through-the-years/static/css/main.1806f93b.css",
+    "main.js": "/satellites-through-the-years/static/js/main.e518481f.js",
+    "static/js/453.721e2ac9.chunk.js": "/satellites-through-the-years/static/js/453.721e2ac9.chunk.js",
+    "index.html": "/satellites-through-the-years/index.html",
+    "main.1806f93b.css.map": "/satellites-through-the-years/static/css/main.1806f93b.css.map",
+    "main.e518481f.js.map": "/satellites-through-the-years/static/js/main.e518481f.js.map",
+    "453.721e2ac9.chunk.js.map": "/satellites-through-the-years/static/js/453.721e2ac9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1806f93b.css",
+    "static/js/main.e518481f.js"
+  ]
+}
